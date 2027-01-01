@@ -1,5 +1,12 @@
 <h1 align="center">⚡ VibeStats</h1>
 
+> [!IMPORTANT]
+> **This project is archived and no longer maintained (January 2027).**
+>
+> Most of my work has moved from the local CLI to the Claude app in the cloud, which has no clean way to sync usage telemetry to a remote GitHub repository. VibeStats also never grew much of a community, so I've decided to stop here.
+>
+> The code and existing releases remain available, but there will be no further updates, fixes or support. Feel free to fork it. To remove VibeStats from a machine, run `vibestats uninstall`. Thank you to everyone who tried it and contributed.
+
 <p align="center">
   <a href="https://github.com/stephenleo/vibestats/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/stephenleo/vibestats/ci.yml?branch=main&label=CI&style=flat-square" alt="CI"></a>
   <a href="https://crates.io/crates/vibestats"><img src="https://img.shields.io/crates/v/vibestats?style=flat-square" alt="Crates.io version"></a>
